@@ -14,6 +14,7 @@ export type TPermission = "public" | "private";
 // Speaker information for an event
 export type TSpeaker = {
     name: string;
+    profile_pic?: string; // Optional URL to speaker's avatar
 };
 
 // Main event data structure

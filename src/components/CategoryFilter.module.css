@@ -1,0 +1,64 @@
+/**
+ * CategoryFilter Styles
+ */
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-lg);
+}
+
+.pill {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: var(--radius-full);
+
+    /* Glass Effect */
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.2));
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.8),
+        0 4px 10px rgba(0, 0, 0, 0.05);
+
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-base);
+    /* Slightly larger */
+    font-weight: var(--font-weight-medium);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    position: relative;
+    overflow: hidden;
+}
+
+.pill:hover {
+    transform: translate(-3px, -3px);
+    background: linear-gradient(135deg, rgba(232, 121, 249, 0.2), rgba(255, 255, 255, 0.4));
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.9),
+        4px 4px 15px rgba(232, 121, 249, 0.25);
+}
+
+.pill:active {
+    transform: translateY(0);
+}
+
+.pill.active {
+    /* Glossy active state like "sans serif" pill in image */
+    background: linear-gradient(135deg, rgba(232, 121, 249, 0.4), rgba(167, 139, 250, 0.2));
+    border: 1px solid var(--color-primary);
+    color: var(--color-text-primary);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.6),
+        0 4px 15px rgba(232, 121, 249, 0.3);
+}
+
+.separator {
+    width: 2px;
+    background-color: var(--color-border);
+    margin: 0 var(--spacing-sm);
+    align-self: stretch;
+}

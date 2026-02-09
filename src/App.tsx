@@ -6,6 +6,7 @@
 
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './contexts/AuthContext';
+import { BookmarkProvider } from './contexts/BookmarkContext';
 import { Header } from './components/Header';
 import { EventsListPage } from './pages/EventsListPage';
 import { LoginPage } from './pages/LoginPage';
@@ -16,17 +17,19 @@ function App() {
     <BrowserRouter>
       {/* AuthProvider wraps everything to provide auth context */}
       <AuthProvider>
-        {/* Header appears on all pages and can access auth via useAuth() */}
-        <Header />
+        <BookmarkProvider>
+          {/* Header appears on all pages and can access auth via useAuth() */}
+          <Header />
 
-        {/* Main content area */}
-        <main>
-          <Routes>
-            <Route path="/" element={<EventsListPage />} />
-            <Route path="/login" element={<LoginPage />} />
-            <Route path="/events/:id" element={<EventDetailPage />} />
-          </Routes>
-        </main>
+          {/* Main content area */}
+          <main>
+            <Routes>
+              <Route path="/" element={<EventsListPage />} />
+              <Route path="/login" element={<LoginPage />} />
+              <Route path="/events/:id" element={<EventDetailPage />} />
+            </Routes>
+          </main>
+        </BookmarkProvider>
       </AuthProvider>
     </BrowserRouter>
   );

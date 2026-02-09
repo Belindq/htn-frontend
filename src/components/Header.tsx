@@ -19,8 +19,13 @@ export function Header() {
             <div className="container">
                 <div className={styles.content}>
                     {/* Logo/Title */}
+                    {/* Logo/Title */}
                     <Link to="/" className={styles.logo}>
-                        <h1 className={styles.title}>HTN Events</h1>
+                        <img
+                            src="https://hackthenorth.com/apple-touch-icon.png"
+                            alt="Hack the North Logo"
+                            className={styles.logoImage}
+                        />
                     </Link>
 
                     {/* Navigation */}
