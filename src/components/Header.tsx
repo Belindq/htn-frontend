@@ -36,9 +36,7 @@ export function Header() {
 
                         {isLoggedIn ? (
                             <div className={styles.userSection}>
-                                <span className={styles.username}>
-                                    {user?.username}
-                                </span>
+
                                 <Button
                                     variant="secondary"
                                     size="sm"
