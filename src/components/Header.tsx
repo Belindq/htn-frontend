@@ -12,15 +12,20 @@ import styles from './Header.module.css';
 
 export function Header() {
     // Get auth state and logout function from context
-    const { isLoggedIn, user, logout } = useAuth();
+    const { isLoggedIn, logout } = useAuth();
 
     return (
         <header className={styles.header}>
             <div className="container">
                 <div className={styles.content}>
                     {/* Logo/Title */}
+                    {/* Logo/Title */}
                     <Link to="/" className={styles.logo}>
-                        <h1 className={styles.title}>HTN Events</h1>
+                        <img
+                            src="https://hackthenorth.com/apple-touch-icon.png"
+                            alt="Hack the North Logo"
+                            className={styles.logoImage}
+                        />
                     </Link>
 
                     {/* Navigation */}
@@ -31,9 +36,7 @@ export function Header() {
 
                         {isLoggedIn ? (
                             <div className={styles.userSection}>
-                                <span className={styles.username}>
-                                    {user?.username}
-                                </span>
+
                                 <Button
                                     variant="secondary"
                                     size="sm"
