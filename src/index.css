@@ -108,6 +108,15 @@
   /* ===== Layout ===== */
   --container-max-width: 1200px;
   --header-height: 80px;
+
+  /* ===== Z-Index ===== */
+  --z-negative: -1;
+  --z-normal: 1;
+  --z-sticky: 100;
+  --z-fixed: 200;
+  --z-modal-backdrop: 300;
+  --z-modal: 400;
+  --z-tooltip: 500;
 }
 
 /* ===== CSS Reset & Base Styles ===== */
